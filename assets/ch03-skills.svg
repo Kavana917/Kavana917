@@ -1,0 +1,107 @@
+<svg width="800" height="430" viewBox="0 0 800 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.28"/>
+    </pattern>
+    <radialGradient id="crtGlow" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#193322"/>
+      <stop offset="75%" stop-color="#0d1a12"/>
+      <stop offset="100%" stop-color="#060c08"/>
+    </radialGradient>
+    <filter id="phosphor" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="screenClip">
+      <rect x="44" y="42" width="564" height="346" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Wooden TV Cabinet -->
+  <rect x="8" y="8" width="784" height="414" rx="34" fill="#6b442a" stroke="#3d2414" stroke-width="5"/>
+  <rect x="18" y="18" width="764" height="394" rx="26" fill="#593720" stroke="#7d5235" stroke-width="2"/>
+
+  <!-- Screen Bezel -->
+  <rect x="34" y="32" width="584" height="366" rx="34" fill="#1c1917" stroke="#2e2925" stroke-width="3"/>
+
+  <!-- CRT Screen -->
+  <g clip-path="url(#screenClip)">
+    <rect x="44" y="42" width="564" height="346" fill="url(#crtGlow)"/>
+
+    <!-- Header Bar -->
+    <text x="74" y="82" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="3" filter="url(#phosphor)">SKILLS</text>
+    <text x="576" y="82" text-anchor="end" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2" opacity="0.85">CH 03</text>
+    <line x1="74" y1="96" x2="576" y2="96" stroke="#22c55e" stroke-opacity="0.25" stroke-width="1"/>
+
+    <!-- Channel Content -->
+    
+    
+        <text x="74" y="138" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" font-weight="700">TypeScript    </text>
+        <text x="225" y="138" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" letter-spacing="1">█████████░░░░░░░░░░░</text>
+        <text x="576" y="138" text-anchor="end" fill="#86efac" font-family="ui-monospace, monospace" font-size="14"> 44.8%</text>
+        
+        <text x="74" y="180" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" font-weight="700">Python        </text>
+        <text x="225" y="180" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" letter-spacing="1">███████░░░░░░░░░░░░░</text>
+        <text x="576" y="180" text-anchor="end" fill="#86efac" font-family="ui-monospace, monospace" font-size="14"> 34.9%</text>
+        
+        <text x="74" y="222" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" font-weight="700">JavaScript    </text>
+        <text x="225" y="222" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" letter-spacing="1">██░░░░░░░░░░░░░░░░░░</text>
+        <text x="576" y="222" text-anchor="end" fill="#86efac" font-family="ui-monospace, monospace" font-size="14">  9.1%</text>
+        
+        <text x="74" y="264" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" font-weight="700">ShaderLab     </text>
+        <text x="225" y="264" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" letter-spacing="1">█░░░░░░░░░░░░░░░░░░░</text>
+        <text x="576" y="264" text-anchor="end" fill="#86efac" font-family="ui-monospace, monospace" font-size="14">  6.4%</text>
+        
+        <text x="74" y="306" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" font-weight="700">CSS           </text>
+        <text x="225" y="306" fill="#4ade80" font-family="ui-monospace, monospace" font-size="15" letter-spacing="1">█░░░░░░░░░░░░░░░░░░░</text>
+        <text x="576" y="306" text-anchor="end" fill="#86efac" font-family="ui-monospace, monospace" font-size="14">  4.8%</text>
+        
+    <text x="74" y="368" fill="#86efac" font-family="ui-monospace, monospace" font-size="13" opacity="0.8">language telemetry · top 5 detected</text>
+    
+
+    <!-- LIVE Indicator -->
+    <circle cx="534" cy="364" r="4" fill="#ef4444" opacity="0.85"/>
+    <text x="544" y="368" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5" opacity="0.55">LIVE</text>
+
+    <!-- CRT Scanlines & Glass Reflection -->
+    <rect x="44" y="42" width="564" height="346" fill="url(#scanlines)"/>
+    <path d="M54 52 Q326 68 598 52 L598 92 Q326 78 54 92 Z" fill="#ffffff" fill-opacity="0.03"/>
+  </g>
+
+  <!-- Right Control Panel -->
+  <!-- CH Dial -->
+  <g transform="translate(694, 108)">
+    <circle r="32" fill="#262322" stroke="#141211" stroke-width="4"/>
+    <circle r="24" fill="#332f2d"/>
+    <g transform="rotate(25)">
+      <rect x="-3" y="-21" width="6" height="14" rx="2" fill="#e7e5e4"/>
+    </g>
+    <text y="50" text-anchor="middle" fill="#d6c7b2" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.5">CH</text>
+  </g>
+
+  <!-- VOL Dial -->
+  <g transform="translate(694, 212)">
+    <circle r="32" fill="#262322" stroke="#141211" stroke-width="4"/>
+    <circle r="24" fill="#332f2d"/>
+    <g transform="rotate(45)">
+      <rect x="-3" y="-21" width="6" height="14" rx="2" fill="#e7e5e4"/>
+    </g>
+    <text y="50" text-anchor="middle" fill="#d6c7b2" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.5">VOL</text>
+  </g>
+
+  <!-- Speaker Grille -->
+  <g fill="#2b190e">
+    <rect x="656" y="282" width="76" height="5" rx="2.5"/>
+    <rect x="656" y="294" width="76" height="5" rx="2.5"/>
+    <rect x="656" y="306" width="76" height="5" rx="2.5"/>
+    <rect x="656" y="318" width="76" height="5" rx="2.5"/>
+    <rect x="656" y="330" width="76" height="5" rx="2.5"/>
+    <rect x="656" y="342" width="76" height="5" rx="2.5"/>
+  </g>
+
+  <!-- Handle Stamp -->
+  <text x="694" y="378" text-anchor="middle" fill="#d6c7b2" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.5">@KAVANA917</text>
+</svg>
