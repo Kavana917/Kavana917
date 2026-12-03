@@ -1,40 +1,26 @@
-## Hi there 👋
 <div align="center">
 
-<!-- CH 01: INTRODUCTION (TOP) -->
-<img src="./assets/ch01-intro.svg" alt="CH 01: Now Showing - Introduction" width="100%" />
+<!-- 1. ABOUT ME BANNER (TOP) -->
+<img src="./assets/01-about.svg" alt="Now Showing - About Me" width="100%" />
 
 <br/><br/>
 
-<!-- CH 02: PROJECTS -->
-<img src="./assets/ch02-projects.svg" alt="CH 02: Projects" width="100%" />
+<!-- 2. FULL RETRO TV WITH AUTO-SCROLLING LIVE FEED -->
+<img src="./assets/02-tv-feed.svg" alt="Retro TV - Auto-Scrolling Telemetry" width="100%" />
 
 <br/><br/>
 
-<!-- CH 03: SKILLS -->
-<img src="./assets/ch03-skills.svg" alt="CH 03: Skills" width="100%" />
+<!-- 3. PINNED PROJECTS (WITH LANGUAGES, NO STARS) -->
+<img src="./assets/03-projects.svg" alt="Pinned Projects" width="100%" />
 
 <br/><br/>
 
-<!-- CH 04: ACTIVITY -->
-<img src="./assets/ch04-activity.svg" alt="CH 04: Activity" width="100%" />
+<!-- 4. LANGUAGES (SQUARE METERS + PERCENTAGES) -->
+<img src="./assets/04-languages.svg" alt="Languages" width="100%" />
 
-<br/>
+<br/><br/>
 
-<sub>Retro TV · 4 channels of live GitHub telemetry</sub>
+<!-- 5. TOOLS & STACK LOGOS -->
+<img src="./assets/05-tools.svg" alt="Tools and Stack" width="100%" />
 
 </div>
-<!--
-**Kavana917/Kavana917** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
